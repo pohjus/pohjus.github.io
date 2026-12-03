@@ -118,8 +118,6 @@ The AWS **Course Assessment** is therefore treated like any other AWS Academy ac
 
 Meeting both 70% requirements gives you grade 1 for that AWS course and makes you eligible to take its exam.tuni.fi exam.
 
-The teacher verifies that the requirements have been met before you take the exam.
-
 If either requirement is below 70%, the AWS course assessment component is failed (grade 0).
 
 ## exam.tuni.fi exams and grades 2–5
