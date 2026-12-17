@@ -312,7 +312,17 @@ It is strictly **forbidden** to use AI tools to complete exercises directly.
 - Asking AI to complete or solve assignment tasks.
 - Copying AI-generated code into submissions.
 
-If you want to use AI as a learning aid, use [ChatGPT Study Mode](https://chatgpt.com/), which is designed to guide you through problems without giving you the answer directly.
+If you want to use AI as a learning aid, use [ChatGPT Study Mode](https://chatgpt.com/en-us/features/study-mode), which is designed to guide you through problems without giving you the answer directly.
+
+To turn it on:
+
+1. Open [ChatGPT](https://chatgpt.com/) and start a new chat.
+2. Click the **+** button next to the message box.
+3. Choose **Study and learn** (it may be under **More**).
+4. A **Study** label appears in the message box; ask your question as usual.
+
+Study Mode is not a guarantee: it can still give you answers directly.
+Use it wisely and do the thinking yourself.
 
 ### Disabling AI Features
 
