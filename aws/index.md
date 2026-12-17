@@ -232,6 +232,8 @@ The required lecture videos for each course are listed here:
 
 Upload your PDFs to the [shared notes folder](https://tuni-my.sharepoint.com/:f:/g/personal/jussi_pohjolainen_tuni_fi/IgB6TMjbPVDpSKlQ9x5EO6JtAU_zLly2zDLvsuCJEEgpnqY).
 
+⚠️ If getting **permission denies** this is Microsoft 💩 bug, use new browser window, incognito window, clear cache, it should work after that.
+
 Use the following filename format:
 
 `studentnumber-cloud-<course>-moduleXX-videoYY.pdf`
