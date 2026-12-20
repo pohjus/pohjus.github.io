@@ -40,13 +40,10 @@ If something goes wrong, see the [FAQ: Java Installation and Setup](FAQ.md).
 
 ## Text Editors
 
-You need a text editor to write Java code. Here are some options:
+You need a plain text editor to write Java code.
 
-- **[Zed](https://zed.dev/)**: Fast, modern editor available for macOS, Windows, and Linux.
-- **[Notepad++](https://notepad-plus-plus.org/)**: Lightweight editor for Windows. Simple and easy to use.
-- **[VS Code](https://code.visualstudio.com/)**: Popular, free editor with Java support via extensions.
-- **[micro](https://micro-editor.github.io/)**: Simple terminal-based editor. Easy to use, works on all platforms.
-- **[IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/)**: Full-featured Java IDE, free community version available. **Not recommended for beginners:** it hides the compile/run process, its autocomplete does too much of the thinking for you, and its project structure adds unnecessary complexity for simple single-file exercises. Some video lectures may use this tool.
+- **[Zed](https://zed.dev/) (recommended)**: Fast, modern editor for Windows, macOS and Linux.
+- **[Notepad++](https://notepad-plus-plus.org/)**: Lightweight, simple editor for Windows.
 
-Any plain text editor will work. Do **not** use a word processor like Microsoft Word.
-Before you start, disable all AI features in your editor, see [Disabling AI Features](README.md#disabling-ai-features).
+You may use any other plain text editor, as long as all its AI features are turned off; see [Disabling AI Features](README.md#disabling-ai-features).
+Do **not** use a word processor like Microsoft Word.
