@@ -34,6 +34,7 @@ Each assignment builds on the previous one.
 
 - Basic computer skills are expected.
 - [Command line usage](https://tkt-lapio.github.io/en/) is especially beneficial, as all exercises are compiled and run from the terminal.
+- Windows users: [A Beginner's Guide to the Windows Command Prompt](https://cmd.speedytuna.com).
 - See the [Command Line Basics](CLI.md) guide for a quick introduction.
 
 ## Assignments
@@ -236,8 +237,6 @@ Never share your student ID, email, credentials, or confidential information on 
 ### Course Guideline
 
 Follow [Arene AI Traffic Light Model](https://sites.tuni.fi/vinkkipankki/tekoaly/liikennevalomalli-nain-ohjeistat-opiskelijoita-tekoalyn-kaytossa/) "Yellow Rule": "The use of AI is allowed, but it must be disclosed."
-
-_Last updated: 2026-12-14 17:19_
 
 ## License
 
