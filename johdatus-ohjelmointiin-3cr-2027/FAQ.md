@@ -3,7 +3,7 @@
 # FAQ: Java Installation and Setup
 
 If you run into problems installing or running Java, check this page first.
-For installation instructions, see the [course README](README.md#installing-java).
+For installation instructions, see the [setup guide](SETUP.md#installing-java).
 
 ---
 

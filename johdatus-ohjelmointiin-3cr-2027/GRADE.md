@@ -56,7 +56,7 @@ Inside the zip, the assignment folders must be at the root:
 
 * Replace `12345` with your own student number.
 * Add assignment folders as you finish them; missing ones count as 0 points.
-* The structure of each assignment folder is described in [Assignment Submission](README.md#assignment-submission).
+* The structure of each assignment folder is described in the [submission guide](SUBMIT.md#example).
 
 ## Step 3: Run It
 

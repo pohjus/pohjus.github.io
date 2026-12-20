@@ -15,13 +15,12 @@ Each assignment builds on the previous one.
   - [Handwritten Video Notes](#handwritten-video-notes)
   - [Required Notes per Assignment](#required-notes-per-assignment)
   - [Assignment Submission](#assignment-submission)
+  - [Deadlines](#deadlines)
 - [Testing Assignments](#testing-assignments)
   - [Step-by-step](#step-by-step)
   - [Checking Your Grade Before Submitting](#checking-your-grade-before-submitting)
 - [Grading](#grading)
 - [Tools](#tools)
-  - [Installing Java](#installing-java)
-  - [Text Editors](#text-editors)
 - [AI Policy](#ai-policy)
   - [Allowed Uses](#allowed-uses)
   - [Prohibited Uses](#prohibited-uses)
@@ -92,77 +91,9 @@ The zip contains all your assignment folders, with both the exercise source file
 - The zip must contain the assignment folders `assignment01/` to `assignment08/` directly at its root.
 - Leave out folders for assignments you have not done; they count as 0 points.
 
-#### How to Create the Zip
+The [submission guide](SUBMIT.md) shows how to create the zip, gives an example of the folder structure, and lists common mistakes and how to fix a wrong submission.
 
-1. Open the folder that contains your `assignment0X` folders.
-2. Select all the `assignment0X` folders you want to submit.
-3. Zip them:
-   - **Windows:** right-click the selection and choose **Show more options > Send to > Compressed (zipped) folder**. See [Zip and unzip files (Microsoft Support)](https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files).
-   - **macOS:** Control-click the selection and choose **Compress**. See [Zip and unzip files and folders on Mac (Apple Support)](https://support.apple.com/guide/mac-help/zip-and-unzip-files-and-folders-on-mac-mchlp2528/mac).
-4. Rename the new zip to your student number, for example `12345.zip`. macOS names it `Archive.zip` and Windows names it after one of the folders.
-
-#### Example
-
-In later assignments you may have multiple `.java` files per exercise:
-
-```text
-12345.zip
-├── assignment01
-│   ├── 01
-│   │   ├── Main.java
-│   │   └── screenshot.png
-│   ├── 02
-│   │   └── Main.java
-│   ├── ...
-│   ├── 10
-│   │   └── Main.java
-│   └── notes
-│       ├── video01.pdf
-│       ├── ...
-│       └── video06.pdf
-├── assignment02
-│   ├── 01
-│   │   └── Main.java
-│   ├── ...
-│   └── notes
-│       ├── video01.pdf
-│       └── ...
-├── ...
-├── assignment07
-│   ├── 01
-│   │   ├── Main.java
-│   │   └── Rectangle.java
-│   ├── 02
-│   │   ├── Main.java
-│   │   └── Rectangle.java
-│   ├── ...
-│   └── notes
-│       ├── video01.pdf
-│       ├── ...
-│       └── video05.pdf
-└── assignment08
-    └── ...
-```
-
-#### Common mistakes
-
-- Do **not** include `Test.java` files in your zip.
-- Do **not** include `.class` files. Only submit `.java` source files, screenshots and `.pdf` video notes.
-- Do **not** upload separate zips for each assignment. Moodle accepts only one file.
-- File and folder names are **case sensitive**: `Main.java`, not `main.java`; `notes/video01.pdf`, not `Notes/Video01.pdf`. Windows and macOS accept both, but grading runs on Linux, where the wrong case fails.
-
-#### Incorrect submission
-
-If you notice an error after submitting (wrong files, missing exercises, incorrect filenames):
-
-1. Fix the problem locally.
-2. Re-create the zip with the correct contents.
-3. Upload the corrected zip before the deadline. **The latest upload replaces the previous one.**
-
-You can also upload your zip during the course and update it as you finish more assignments.
-Always upload the full zip with all your assignments, not only the newest one.
-
-#### Deadlines
+### Deadlines
 
 - Course period: `2027-01-11` to `2027-12-01`
 - **Recommendation:** if you are taking Object Oriented Programming at TAMK in spring 2027, you are strongly encouraged to complete this course before week 9 (by `2027-02-28`).
@@ -249,53 +180,8 @@ Each test equals 1 point.
 
 ## Tools
 
-### Installing Java
-
-Install **Eclipse Temurin 25** from the [Adoptium website](https://adoptium.net/).
-
-#### Windows
-
-1. Go to [https://adoptium.net/](https://adoptium.net/).
-2. Download the **Windows x64** `.msi` installer for **Temurin 25**.
-3. Run the installer. During installation, make sure the option **"Add to PATH"** is enabled.
-4. Open **Command Prompt**: press `Win + R`, type `cmd`, and press Enter.
-
-#### macOS
-
-1. Go to [https://adoptium.net/](https://adoptium.net/).
-2. Download the **macOS** installer (`.pkg`) for **Temurin 25**. Choose **aarch64** if you have an Apple Silicon Mac (M1/M2/M3/M4), or **x64** for an older Intel Mac.
-3. Run the installer.
-4. Open **Terminal**: press `Cmd + Space`, type `Terminal`, and press Enter.
-
-#### Linux
-
-1. Go to [https://adoptium.net/](https://adoptium.net/).
-2. Download the **Linux x64** `.tar.gz` archive for **Temurin 25**.
-3. Extract and add to your PATH, or use your distribution's package manager. See the [Adoptium installation guide](https://adoptium.net/installation/linux/) for details.
-
-#### Verify Installation
-
-Open a terminal and run:
-
-```bash
-java --version
-javac --version
-```
-
-If something goes wrong, see the [FAQ: Java Installation and Setup](FAQ.md).
-
-### Text Editors
-
-You need a text editor to write Java code. Here are some options:
-
-- **[Zed](https://zed.dev/)**: Fast, modern editor available for macOS, Windows, and Linux.
-- **[Notepad++](https://notepad-plus-plus.org/)**: Lightweight editor for Windows. Simple and easy to use.
-- **[VS Code](https://code.visualstudio.com/)**: Popular, free editor with Java support via extensions.
-- **[micro](https://micro-editor.github.io/)**: Simple terminal-based editor. Easy to use, works on all platforms.
-- **[IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/)**: Full-featured Java IDE, free community version available. **Not recommended for beginners:** it hides the compile/run process, its autocomplete does too much of the thinking for you, and its project structure adds unnecessary complexity for simple single-file exercises. Some video lectures may use this tool.
-
-Any plain text editor will work. Do **not** use a word processor like Microsoft Word.
-Before you start, disable all AI features in your editor, see [Disabling AI Features](#disabling-ai-features).
+You need Java (Eclipse Temurin 25) and a plain text editor.
+The [setup guide](SETUP.md) shows how to install Java on Windows, macOS and Linux, and which editors to use.
 
 ## AI Policy
 

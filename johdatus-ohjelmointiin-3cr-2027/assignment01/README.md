@@ -149,7 +149,7 @@ See the shared testing instructions in the
 | [Command Line Interface (CLI) For Beginners](https://www.youtube.com/watch?v=mUXVBMhr7Xg) | 25:58  | `notes/video01.pdf` |
 | [Using Java from CLI](https://www.youtube.com/watch?v=uA4eQbC3JgA)                        | 5:43   | `notes/video02.pdf` |
 
-Follow the [installation instructions](../README.md#installing-java) in the course README.
+Follow the [installation instructions](../SETUP.md#installing-java) in the setup guide.
 
 ### Deliverable
 
