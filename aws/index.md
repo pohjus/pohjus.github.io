@@ -106,15 +106,31 @@ Each AWS Academy course is treated as a separate assessment component.
 To pass an AWS Academy course with at least grade 1, you must complete both of the following requirements:
 
 1. Submit handwritten notes for at least **70% of the required lecture videos**.
-2. Complete at least **70% of all AWS Academy activities** in that course.
+2. Earn at least **70% of the total points of all AWS Academy activities** in that course.
 
 Both requirements must reach at least 70%. A result below 70% does not meet the requirement.
 
 AWS Academy activities include labs, tests, knowledge checks, Course Assessments, and other activities included in the course.
 
-No individual activity is mandatory. The requirement is based on completing at least 70% of all activities in the AWS Academy course.
+### How the activity points are calculated
 
-The AWS **Course Assessment** is therefore treated like any other AWS Academy activity. It is included when calculating the 70% activity requirement, but completing the Course Assessment itself is not mandatory if the 70% requirement is reached through other activities.
+The activity requirement is based on **points**, not on the number of activities you have submitted.
+
+Your percentage is your earned points divided by the maximum points of **all** activities in the course:
+
+- Activities you have not submitted count as 0 points.
+- Partly completed activities count with the points you earned.
+- No individual activity is mandatory, and no individual activity has its own pass mark.
+
+For example, if the maximum points of all activities in a course add up to 1000, you need at least 700 points.
+
+### How to check your percentage
+
+1. Open **Grades** in the AWS Academy course.
+2. Uncheck **Calculate based only on graded assignments**.
+3. Read the total percentage.
+
+When the box is checked, the percentage only includes activities you have submitted and is higher than your real result. Only the percentage shown with the box unchecked counts.
 
 Meeting both 70% requirements gives you grade 1 for that AWS course and makes you eligible to take its exam.tuni.fi exam.
 
@@ -133,7 +149,7 @@ If you complete both 5-credit TAMK courses, you therefore take **four separate e
 
 The exams are available from **30.11.2026 to 28.02.2027**.
 
-You must meet the 70% handwritten-notes requirement and the 70% AWS-activities requirement for the corresponding AWS course before taking its exam.
+You must meet the 70% handwritten-notes requirement and the 70% activity points requirement for the corresponding AWS course before taking its exam.
 
 Exam questions are selected randomly, so students may receive different questions.
 
@@ -195,7 +211,7 @@ There are several different assessments in AWS Academy and TAMK. Do not confuse 
 
 The **AWS Course Assessment** is a multiple-choice assessment inside AWS Academy.
 
-It is counted as one of the AWS Academy activities and is therefore included in the 70% activity requirement.
+It is counted as one of the AWS Academy activities. Its points are included in the 70% activity points requirement.
 
 It is not the TAMK grading exam.
 
