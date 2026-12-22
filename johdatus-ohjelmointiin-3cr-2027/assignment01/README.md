@@ -270,10 +270,10 @@ This example uses [Zed](https://zed.dev) - text editor.
 
 ## 3. User Input and Output
 
-| Video                                                                                                                      | Notes               |
-| -------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| [Java variables are easy!](https://www.youtube.com/watch?v=TGVLmr194DI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=2)    | `notes/video03.pdf` |
-| [User input in Java is easy!](https://www.youtube.com/watch?v=RAthlOQUMkc&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=3) | `notes/video04.pdf` |
+| Video                                                                                                                            | Notes               |
+| -------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| [Java Variables (Pohjolainen)](https://tuni.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=26ecc07e-5819-4197-b680-b52800e969d8)  | `notes/video03.pdf` |
+| [Java User Input (Pohjolainen)](https://tuni.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0b2e40be-d497-4edb-89bd-b52800e949d6) | `notes/video04.pdf` |
 
 `IO.readln` reads a line of text from the user. It takes a prompt string as a parameter and returns the user's input as a `String`.
 
@@ -321,9 +321,9 @@ void main() {
 
 ## 4. Two Integers and If
 
-| Video                                                                                                                       | Notes               |
-| --------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| [Java if statements are easy!](https://www.youtube.com/watch?v=Q_ll-EKocuI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=7) | `notes/video05.pdf` |
+| Video                                                                                                                               | Notes               |
+| ----------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| [Java If Statements (Pohjolainen)](https://tuni.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1ed65646-80d6-4141-a2ea-b52800e94dee) | `notes/video05.pdf` |
 
 - [If statement (tutorial)](https://www.w3schools.com/java/java_conditions.asp)
 
