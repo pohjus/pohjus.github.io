@@ -321,6 +321,12 @@ void main() {
 
 ## 4. Two Integers and If
 
+| Video                                                                                                                       | Length | Notes               |
+| --------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------- |
+| [Java if statements are easy!](https://www.youtube.com/watch?v=Q_ll-EKocuI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=7) | 13:29  | `notes/video05.pdf` |
+
+- [If statement (tutorial)](https://www.w3schools.com/java/java_conditions.asp)
+
 Ask the user for two integers. If the first number is greater than the second, print `"hellurei"`.
 
 ```java
@@ -345,12 +351,6 @@ If the first number is not greater, nothing extra is printed:
 Enter first number: 2
 Enter second number: 7
 ```
-
-| Video                                                                                                                       | Length | Notes               |
-| --------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------- |
-| [Java if statements are easy!](https://www.youtube.com/watch?v=Q_ll-EKocuI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=7) | 13:29  | `notes/video05.pdf` |
-
-- [If statement (tutorial)](https://www.w3schools.com/java/java_conditions.asp)
 
 ### Test
 
@@ -470,6 +470,12 @@ you're old
 
 ## 8. Repeat User-Defined Times
 
+| Video                                                                                                                                 | Length | Notes               |
+| ------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------- |
+| [Learn Java while loops in 12 minutes!](https://www.youtube.com/watch?v=ZjHJrmYknrk&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=21) | 12:24  | `notes/video06.pdf` |
+
+- [While loop (tutorial)](https://www.w3schools.com/java/java_while_loop.asp)
+
 Ask the user for a number. Print `"Batman"` that many times using a `while` loop.
 
 ### Example
@@ -491,12 +497,6 @@ Batman
 ```text
 Enter a number: 0
 ```
-
-| Video                                                                                                                                 | Length | Notes               |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------- |
-| [Learn Java while loops in 12 minutes!](https://www.youtube.com/watch?v=ZjHJrmYknrk&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=21) | 12:24  | `notes/video06.pdf` |
-
-- [While loop (tutorial)](https://www.w3schools.com/java/java_while_loop.asp)
 
 ### Test
 
