@@ -53,9 +53,9 @@ See the shared testing instructions in the
 
 ## Arrays
 
-| Video | Length | Notes |
-|-------|--------|-------|
-| [Learn Java arrays in 9 minutes!](https://www.youtube.com/watch?v=9dr2mHYYoug&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=31) | 9:09 | `notes/video01.pdf` |
+| Video | Notes |
+|-------|-------|
+| [Learn Java arrays in 9 minutes!](https://www.youtube.com/watch?v=9dr2mHYYoug&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=31) | `notes/video01.pdf` |
 
 See also: [Java Arrays (W3Schools)](https://www.w3schools.com/java/java_arrays.asp)
 
@@ -177,9 +177,9 @@ Pekka
 
 ### 4. Ten Integers and Sum
 
-| Video | Length | Notes |
-|-------|--------|-------|
-| [Enter USER INPUT into an ARRAY!](https://www.youtube.com/watch?v=ah5bAnGpmKY&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=32) | 8:03 | `notes/video02.pdf` |
+| Video | Notes |
+|-------|-------|
+| [Enter USER INPUT into an ARRAY!](https://www.youtube.com/watch?v=ah5bAnGpmKY&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=32) | `notes/video02.pdf` |
 
 Implement a program that asks the user for ten integers and stores them
 in an array using a `for` loop. Finally, print the sum of the values in
@@ -351,9 +351,9 @@ java Main.java 3 --% * 3
 
 ### 7. Count Occurrences
 
-| Video | Length | Notes |
-|-------|--------|-------|
-| [How to SEARCH an ARRAY easy!](https://www.youtube.com/watch?v=EB9-OOnCthg&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=33) | 7:29 | `notes/video03.pdf` |
+| Video | Notes |
+|-------|-------|
+| [How to SEARCH an ARRAY easy!](https://www.youtube.com/watch?v=EB9-OOnCthg&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=33) | `notes/video03.pdf` |
 
 Implement a program that counts how many times a value appears in
 an array.
@@ -395,9 +395,9 @@ parsing exceptions.
 
 ## File I/O
 
-| Video | Length | Notes |
-|-------|--------|-------|
-| [How to READ FILES with Java in 8 minutes!](https://www.youtube.com/watch?v=eHjbvgw4hsI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=59) | 6:54 | `notes/video04.pdf` |
+| Video | Notes |
+|-------|-------|
+| [How to READ FILES with Java in 8 minutes!](https://www.youtube.com/watch?v=eHjbvgw4hsI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=59) | `notes/video04.pdf` |
 
 You can read a text file into an array using `Files.readAllLines`:
 
@@ -501,9 +501,9 @@ Convert the file contents to a `String[]` before processing them.
 
 ## Exception Handling
 
-| Video | Length | Notes |
-|-------|--------|-------|
-| [Learn EXCEPTION HANDLING in 8 minutes!](https://www.youtube.com/watch?v=u1PROb-aRUI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=57) | 8:02 | `notes/video05.pdf` |
+| Video | Notes |
+|-------|-------|
+| [Learn EXCEPTION HANDLING in 8 minutes!](https://www.youtube.com/watch?v=u1PROb-aRUI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=57) | `notes/video05.pdf` |
 
 Sometimes code can fail while running, for example because:
 

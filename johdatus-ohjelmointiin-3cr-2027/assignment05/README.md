@@ -52,11 +52,11 @@ See the shared testing instructions in the
 
 ## Methods
 
-| Video | Length | Notes |
-|-------|--------|-------|
-| [METHODS in Java are easy!](https://www.youtube.com/watch?v=JKecvKiNX2I&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=26) | 15:24 | `notes/video01.pdf` |
-| [Learn Java overloaded methods in 6 minutes!](https://www.youtube.com/watch?v=nhnAx79gxCM&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=27) | 6:08 | `notes/video02.pdf` |
-| [Learn VARIABLE SCOPE in 4 minutes!](https://www.youtube.com/watch?v=eVCK1jlopmY&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=28) | 4:58 | `notes/video03.pdf` |
+| Video | Notes |
+|-------|-------|
+| [METHODS in Java are easy!](https://www.youtube.com/watch?v=JKecvKiNX2I&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=26) | `notes/video01.pdf` |
+| [Learn Java overloaded methods in 6 minutes!](https://www.youtube.com/watch?v=nhnAx79gxCM&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=27) | `notes/video02.pdf` |
+| [Learn VARIABLE SCOPE in 4 minutes!](https://www.youtube.com/watch?v=eVCK1jlopmY&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=28) | `notes/video03.pdf` |
 
 See also:
 

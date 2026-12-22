@@ -144,10 +144,10 @@ See the shared testing instructions in the
 
 ## 1. Install Java
 
-| Video                                                                                     | Length | Notes               |
-| ----------------------------------------------------------------------------------------- | ------ | ------------------- |
-| [Command Line Interface (CLI) For Beginners](https://www.youtube.com/watch?v=mUXVBMhr7Xg) | 25:58  | `notes/video01.pdf` |
-| [Using Java from CLI](https://www.youtube.com/watch?v=uA4eQbC3JgA)                        | 5:43   | `notes/video02.pdf` |
+| Video                                                                                     | Notes               |
+| ----------------------------------------------------------------------------------------- | ------------------- |
+| [Command Line Interface (CLI) For Beginners](https://www.youtube.com/watch?v=mUXVBMhr7Xg) | `notes/video01.pdf` |
+| [Using Java from CLI](https://www.youtube.com/watch?v=uA4eQbC3JgA)                        | `notes/video02.pdf` |
 
 Follow the [installation instructions](../SETUP.md#installing-java) in the setup guide.
 
@@ -270,10 +270,10 @@ This example uses [Zed](https://zed.dev) - text editor.
 
 ## 3. User Input and Output
 
-| Video                                                                                                                      | Length | Notes               |
-| -------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------- |
-| [Java variables are easy!](https://www.youtube.com/watch?v=TGVLmr194DI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=2)    | 20:32  | `notes/video03.pdf` |
-| [User input in Java is easy!](https://www.youtube.com/watch?v=RAthlOQUMkc&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=3) | 15:55  | `notes/video04.pdf` |
+| Video                                                                                                                      | Notes               |
+| -------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| [Java variables are easy!](https://www.youtube.com/watch?v=TGVLmr194DI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=2)    | `notes/video03.pdf` |
+| [User input in Java is easy!](https://www.youtube.com/watch?v=RAthlOQUMkc&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=3) | `notes/video04.pdf` |
 
 `IO.readln` reads a line of text from the user. It takes a prompt string as a parameter and returns the user's input as a `String`.
 
@@ -321,9 +321,9 @@ void main() {
 
 ## 4. Two Integers and If
 
-| Video                                                                                                                       | Length | Notes               |
-| --------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------- |
-| [Java if statements are easy!](https://www.youtube.com/watch?v=Q_ll-EKocuI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=7) | 13:29  | `notes/video05.pdf` |
+| Video                                                                                                                       | Notes               |
+| --------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| [Java if statements are easy!](https://www.youtube.com/watch?v=Q_ll-EKocuI&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=7) | `notes/video05.pdf` |
 
 - [If statement (tutorial)](https://www.w3schools.com/java/java_conditions.asp)
 
@@ -470,9 +470,9 @@ you're old
 
 ## 8. Repeat User-Defined Times
 
-| Video                                                                                                                                 | Length | Notes               |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------------------- |
-| [Learn Java while loops in 12 minutes!](https://www.youtube.com/watch?v=ZjHJrmYknrk&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=21) | 12:24  | `notes/video06.pdf` |
+| Video                                                                                                                                 | Notes               |
+| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| [Learn Java while loops in 12 minutes!](https://www.youtube.com/watch?v=ZjHJrmYknrk&list=PLZPZq0r_RZOOj_NOZYq_R2PECIMglLemc&index=21) | `notes/video06.pdf` |
 
 - [While loop (tutorial)](https://www.w3schools.com/java/java_while_loop.asp)
 
